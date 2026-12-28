@@ -1,0 +1,23 @@
+# Python — bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual enviroment
+.venv/
+venv/
+env/
+
+# Kate and KDE / Linux
+*~
+.*.kate-swp
+*.kate-swp
+.kateproject.d/
+.directory
+
+# Archives
+*.zip
+*.tar.gz
