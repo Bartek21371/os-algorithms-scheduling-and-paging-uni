@@ -17,6 +17,7 @@ env/
 *.kate-swp
 .kateproject.d/
 .directory
+DEVLOG.md
 
 # Archives
 *.zip
