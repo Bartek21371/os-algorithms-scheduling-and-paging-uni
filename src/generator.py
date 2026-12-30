@@ -100,3 +100,12 @@ def load_paging_sequences(filepath):
 
     return sequences
 
+# Block of execution
+if __name__ == "__main__":
+    cpu_sequences = generate_cpu_sequences()
+    save_cpu_sequences(cpu_sequences, "data/cpu_baseline.csv")
+
+    paging_sequences = generate_paging_sequences()
+    save_paging_sequences(paging_sequences, "data/paging_baseline.csv")
+
+    print("Baseline datasets generated in data/")
