@@ -10,8 +10,8 @@ def run_sjf(processes):
     ready_queue = []
     completed = []
 
-    # Take processes on state
     while pending or ready_queue:
+        # Take processes on state
         while pending and pending[0].arrival_time <= current_time:
             element = pending.pop(0)
             ready_queue.append(element)
