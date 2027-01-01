@@ -38,12 +38,10 @@ class TestFifoSecondChanceV1(unittest.TestCase):
     # Test validation on input number of frames
     def test_invalid_number_frames_raises_error(self):
         pages = [1, 2]
-        num_frames_1 = 0
-        num_frames_2 = -3
         with self.assertRaises(ValueError):
-            run_fifo_second_chance_v1(pages, num_frames_1)
+            run_fifo_second_chance_v1(pages, num_frames=0)
         with self.assertRaises(ValueError):
-            run_fifo_second_chance_v1(pages, num_frames_2)
+            run_fifo_second_chance_v1(pages, num_frames=-3)
 
     # Test empty input of pages and check does not mutate original data
     def test_empty_input_and_does_not_mutate_input(self):
