@@ -38,7 +38,7 @@ def run_round_robin(processes, time_quantum):
             ready_queue.append(pending.pop(0))
 
         # Decide what do with actual process
-        if current_process.remaining_time == 0:
+        if current_process.remaining_time <= 1e-9:
             current_process.finish(current_time)
             completed.append(current_process)
         else:
